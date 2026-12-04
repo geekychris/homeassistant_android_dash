@@ -242,7 +242,7 @@ class ConfigurationDaoTest {
     fun apiToken_shouldBeStoredSecurely() = runBlocking {
         // Arrange
         val longToken =
-            "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJhYmNkZWYxMjM0NTYiLCJpYXQiOjE2NzAwMDAwMDAsImV4cCI6MTk4NTM2MDAwMH0.test_signature"
+            "FAKE_TEST_TOKEN_NOT_A_REAL_CREDENTIAL"
         val config = Configuration(0, "Secure", "url", "url", longToken, true)
 
         // Act
