@@ -10,7 +10,7 @@ The app now includes a **default configuration** that is automatically created o
 - **Internal URL**: `http://192.168.1.82:8123`
 - **External URL**: `http://hitorro.com:8123`
 - **API Token**:
-  `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiIzOThjYThlZjRhOTY0YThlYjg2NDY1MDVhODFmMWNiZSIsImlhdCI6MTc2NTQyMjA1MCwiZXhwIjoyMDgwNzgyMDUwfQ.4VdumgNedC5sZbwK3b0R8TTrsUy5_q6kBKDDOLoOmXI`
+  `<YOUR_HOME_ASSISTANT_LONG_LIVED_TOKEN>`
 - **Status**: Active by default
 
 ## How It Works

@@ -20,3 +20,9 @@ app/src/main/assets/default_config.json
 # HAbitat logo source file
 HA-bitat.png
 app/HA-bitat.png
+
+# IDE state (contains chat history) and local secrets - never commit
+.idea/
+toks.txt
+*.local.json
+.env
