@@ -1,5 +1,7 @@
-# Jenkins pr-check build definition (cloud-stack convention).
-# Needs JDK 17 and the Android SDK (platform android-35) on the build agent.
-commands:
-  build: ./gradlew --no-daemon --console=plain assembleDebug
-  test: ./gradlew --no-daemon --console=plain testDebugUnitTest
+stack: android-app
+# Jenkins pr-check: built on the `android` agent (selected automatically for a
+# Gradle repo with a root gradlew and a com.android.application module).
+# Default commands run: ./gradlew assembleDebug testDebugUnitTest
+#   - assembleDebug: compiles the debug app (Kotlin, KSP/Room, viewBinding)
+#   - testDebugUnitTest: JVM unit tests
+# Not checked: lint, instrumented (androidTest) tests.
