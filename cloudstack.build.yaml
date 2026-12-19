@@ -1,0 +1,10 @@
+# Jenkins pr-check build definition (cloud-stack convention).
+# Requires the Jenkins image to provide a JDK and the Android SDK (ANDROID_HOME, platform 36).
+# Schema keys are unverified: `cws build init` was not available when this was written.
+build:
+  - name: compile-debug
+    run: ./gradlew --no-daemon --console=plain assembleDebug
+test:
+  - name: unit-tests
+    run: ./gradlew --no-daemon --console=plain testDebugUnitTest
+    junit: app/build/test-results/testDebugUnitTest/*.xml
