@@ -1,5 +1,5 @@
 # Jenkins pr-check build definition (cloud-stack convention).
-# Stack android-app: JDK 17 + Android SDK (platform android-35); runs on the `android` agent.
+# Needs JDK 17 and the Android SDK (platform android-35) on the build agent.
 commands:
   build: ./gradlew --no-daemon --console=plain assembleDebug
   test: ./gradlew --no-daemon --console=plain testDebugUnitTest
