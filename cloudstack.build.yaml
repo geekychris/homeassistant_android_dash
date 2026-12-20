@@ -1,0 +1,10 @@
+stack: android-app
+# Jenkins pr-check: built on the `android` agent (selected automatically for a
+# Gradle repo with a root gradlew and a com.android.application module).
+#   - build: compiles the debug app (Kotlin, KSP/Room, viewBinding)
+#   - test: JVM unit tests
+# Not checked: lint, instrumented (androidTest) tests.
+commands:
+  build: ./gradlew assembleDebug
+  test: ./gradlew testDebugUnitTest
+  verify: ./gradlew assembleDebug testDebugUnitTest

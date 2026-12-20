@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.simplehomeassistant"
-    compileSdk = 36
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.simplehomeassistant"
