@@ -10,7 +10,7 @@ If you have one home and use DuckDNS for remote access:
 Configuration Name: Home
 Internal URL: http://192.168.1.100:8123
 External URL: https://myhome.duckdns.org
-API Token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...
+API Token: <your-long-lived-access-token>
 ```
 
 **When to use Internal:** When you're connected to your home WiFi
@@ -24,7 +24,7 @@ API Token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...
 Configuration Name: Belmont House
 Internal URL: http://192.168.1.100:8123
 External URL: https://belmont.myhomes.duckdns.org
-API Token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz...
+API Token: <your-long-lived-access-token>
 ```
 
 ### Vacation Home (Orlando)
@@ -33,7 +33,7 @@ API Token: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUz...
 Configuration Name: Orlando Vacation Home
 Internal URL: http://192.168.2.50:8123
 External URL: https://orlando.myhomes.duckdns.org
-API Token: eyJ0eXBiOiJKV2QiLCJhbGdpOi...
+API Token: <your-long-lived-access-token>
 ```
 
 ## Example 3: With Nabu Casa
@@ -44,7 +44,7 @@ If you're using Home Assistant Cloud (Nabu Casa):
 Configuration Name: My Home
 Internal URL: http://homeassistant.local:8123
 External URL: https://abcdefgh12345678.ui.nabu.casa
-API Token: eyJ0eXAiOiJKV1QiLCJhbGciOi...
+API Token: <your-long-lived-access-token>
 ```
 
 ## Example 4: Custom Domain
@@ -55,7 +55,7 @@ If you have your own domain:
 Configuration Name: Smart Home
 Internal URL: http://192.168.0.150:8123
 External URL: https://homeassistant.example.com
-API Token: eyJ0eXAiOiJKV1QiLCJhbGciOi...
+API Token: <your-long-lived-access-token>
 ```
 
 ## Example 5: Multiple Locations (Family Setup)
