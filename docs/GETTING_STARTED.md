@@ -140,7 +140,7 @@ When you're on your home network, use **Internal**. When you're away, use **Exte
 Name: Belmont
 Internal: http://192.168.1.100:8123
 External: https://belmont.home.duckdns.org
-Token: eyJ0eXAiOiJKV1QiLCJhbGc... (your token)
+Token: <your-long-lived-access-token> (your token)
 
 Selected Entities:
 - Living Room Lights
@@ -156,7 +156,7 @@ Selected Entities:
 Name: Orlando
 Internal: http://192.168.2.50:8123
 External: https://orlando.vacation.duckdns.org
-Token: eyJ0eXBiOiJKV2QiLCJhbGd... (different token)
+Token: <your-long-lived-access-token> (different token)
 
 Selected Entities:
 - Pool Pump

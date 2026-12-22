@@ -20,7 +20,7 @@ The app includes a pre-configured "Belmont" setup:
 Name: Belmont
 Internal URL: http://192.168.1.82:8123
 External URL: http://hitorro.com:8123
-API Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9... (full token configured)
+API Token: <your-long-lived-access-token> (full token configured)
 Status: Active and Ready
 ```
 
